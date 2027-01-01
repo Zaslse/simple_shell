@@ -235,8 +235,4 @@ holbertonschool-simple_shell/
 - **Mohammed AbdulAziz AlBadyea**
 - **Lujain Abdul Mohsen Alsultan**
 
-## 🙏 Acknowledgments
 
-This project was developed as part of the **Holberton School** low-level
-programming curriculum, recreating the fundamentals of a UNIX command
-interpreter in C.
